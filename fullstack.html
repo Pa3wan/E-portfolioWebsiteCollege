@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Development - ePortfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Quicksand:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Pawan's ePortfolio</h1>
+    <nav aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html" aria-current="page">Full Stack</a></li>
+        <li><a href="htmlpage.html">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section>
+  <h2>What is Full Stack Development?</h2>
+  <p>
+    Full stack development is about building the entire web application —
+    both the <strong>front-end</strong> (the part users see and interact with)
+    and the <strong>back-end</strong> (the server, database, and logic that
+    power the app). A full stack developer understands how these layers
+    connect and work together.
+  </p>
+    <section>
+      <h2>Demo: Simple Task App (Front ↔ Back Simulation)</h2>
+      <form id="taskForm" aria-label="Add new task">
+        <label for="taskInput">Task:</label>
+        <input type="text" id="taskInput" required aria-required="true">
+        <button type="submit">Add Task</button>
+      </form>
+      
+      <ul id="taskList" aria-live="polite"></ul>
+      <div id="serverLog" class="console" aria-live="polite">
+        <p><strong>Server Log:</strong></p>
+      </div>
+    </section>
+
+    <!-- Reflection -->
+    <section>
+      <h2>Reflection</h2>
+      <p>
+        This demo shows how a front-end form interacts with a simulated back-end.
+        It demonstrates create, read, update, and delete (CRUD) actions.
+        A real system would use a server and database instead of localStorage.
+        The strength is that it’s simple and works in the browser. The limitation
+        is that it doesn’t handle real user accounts, security, or scaling.
+        An improvement would be connecting this interface to a Node.js/Express API
+        with a database.
+      </p>
+    </section>
+
+    <section>
+            <h3>Front-End (Client Side)</h3>
+  <p>
+    The front-end is everything that runs in the browser: HTML for structure,
+    CSS for styling, and JavaScript for interactivity. It’s what the user
+    sees and clicks on.
+  </p>
+
+   <h3>Back-End (Server Side)</h3>
+  <p>
+    The back-end is the hidden part of the application. It handles requests
+    from the front-end, applies business logic, talks to the database, and
+    sends responses back. Common technologies include Node.js, Express,
+    Django, Flask, and Java.
+  </p>
+
+   <h3>Database</h3>
+  <p>
+    Applications need to store and retrieve data, which is where databases
+    come in. Relational databases like MySQL and PostgreSQL use tables and
+    rows, while NoSQL databases like MongoDB store data as flexible
+    documents.
+  </p>
+
+   <h3>How They Work Together</h3>
+  <p>
+    A user interacts with the front-end (e.g., submitting a form). The
+    request goes to the back-end, which processes it, updates or reads from
+    the database, and sends a response back. This cycle is the heart of
+    full stack development.
+  </p>
+
+
+  <h3>Beyond Coding</h3>
+  <p>
+    Full stack also includes deployment, version control (like Git), cloud
+    hosting, and continuous integration. In other words, it’s the complete
+    picture of building, running, and maintaining modern web applications.
+  </p>
+    </section>
+
+
+    <section>
+  <h2>Reflection</h2>
+  <p>
+    This page demonstrates the idea of full stack development by showing how 
+    front-end code (the form) connects to back-end logic (the simulated server 
+    with localStorage) and updates the data. Although the demo is simplified 
+    and does not use a real database or API, it illustrates the full cycle of 
+    request → processing → response. This helped me understand how front-end 
+    and back-end roles connect, and where improvements like authentication, 
+    error handling, and deployment would be needed in a real system.
+  </p>
+</section>
+
+
+    
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2025 Pawan Pandey | ePortfolio Project</p>
+  </footer>
+
+  <script src="assets/js/fullstack-demo.js"></script>
+</body>
+</html>

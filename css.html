@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS - ePortfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Quicksand:wght@600&display=swap"
+    rel="stylesheet" />
+  <style>
+    .color-demo p {
+      padding: 5px;
+    }
+
+    .red {
+      color: red;
+    }
+
+    .blue-bg {
+      background-color: lightblue;
+    }
+
+    .font-demo p {
+      margin: 5px 0;
+    }
+
+    .serif {
+      font-family: Georgia, serif;
+    }
+
+    .sans {
+      font-family: Arial, sans-serif;
+    }
+
+    .mono {
+      font-family: "Courier New", monospace;
+    }
+
+    .box {
+      border: 2px solid #333;
+      margin: 10px;
+      padding: 15px;
+      width: 200px;
+    }
+
+    .flex-container {
+      display: flex;
+      gap: 10px;
+      background: #eee;
+      padding: 10px;
+    }
+
+    .flex-item {
+      background: #1e90ff;
+      color: white;
+      padding: 10px;
+      flex: 1;
+      text-align: center;
+    }
+
+    .responsive-box {
+      background: teal;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .responsive-box {
+        background: orange;
+      }
+    }
+
+    .demo-link {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .demo-link:hover,
+    .demo-link:focus {
+      outline: 2px solid #3a3e97;
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <h1>Pawan's ePortfolio</h1>
+    <nav aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="htmlpage.html">HTML</a></li>
+        <li><a href="css.html" aria-current="page">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section>
+      <h2>What is CSS?</h2>
+      <p>
+        CSS styles and lays out web pages—colors, fonts, spacing, responsive
+        behavior—without changing the HTML structure.
+      </p>
+    </section>
+
+    <section>
+      <h2>Demo: CSS in Action</h2>
+
+      <h3>1. Colors</h3>
+      <div class="color-demo">
+        <p class="red">This text is red.</p>
+        <p class="blue-bg">This paragraph has a blue background.</p>
+      </div>
+
+      <h3>2. Fonts</h3>
+      <div class="font-demo">
+        <p class="serif">This is serif font (Georgia).</p>
+        <p class="sans">This is sans-serif font (Arial).</p>
+        <p class="mono">This is monospace font (Courier New).</p>
+      </div>
+
+      <h3>3. Box Model</h3>
+      <div class="box">
+        This box has padding inside, a border, and margin outside.
+      </div>
+
+      <h3>4. Layout with Flexbox</h3>
+      <div class="flex-container">
+        <div class="flex-item">Box 1</div>
+        <div class="flex-item">Box 2</div>
+        <div class="flex-item">Box 3</div>
+      </div>
+
+      <h3>5. Responsive Design (Media Query)</h3>
+      <p>Resize the browser window below 600px width to see the color change:</p>
+      <div class="responsive-box">I change color when the screen is small.</div>
+
+      <p style="margin-top:12px;">
+        <a class="demo-link" href="#">Hover or focus me</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>Reflection</h2>
+      <p>
+        This page demonstrates colors, fonts, the box model, layouts with flexbox,
+        and responsive design with media queries. CSS can fully transform the look
+        of a page while keeping HTML clean.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Pawan Pandey | ePortfolio Project</p>
+  </footer>
+</body>
+
+</html>

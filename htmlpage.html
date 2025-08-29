@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML - ePortfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Quicksand:wght@600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Pawan's ePortfolio</h1>
+    <nav aria-label="Main Navigation">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="htmlpage.html" aria-current="page">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section>
+      <h2>HTML Overview</h2>
+      <p>
+        HTML is the backbone of web pages. It structures content into elements
+        such as headings, paragraphs, links, lists, images, tables, and forms.
+      </p>
+    </section>
+
+    <section>
+      <h3>Headings (&lt;h1&gt;–&lt;h6&gt;)</h3>
+      <p>Headings give structure and improve accessibility and SEO.</p>
+      <h1>This is H1</h1>
+      <h2>This is H2</h2>
+      <h3>This is H3</h3>
+    </section>
+
+    <section>
+      <h3>Paragraph (&lt;p&gt;)</h3>
+      <p>Paragraphs are used for blocks of text.</p>
+      <p>This is an example of a paragraph with some text inside it.</p>
+    </section>
+
+    <section>
+      <h3>Links (&lt;a&gt;)</h3>
+      <p>Links connect pages or external websites via the <code>href</code> attribute.</p>
+      <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">Visit MDN Docs</a>
+    </section>
+
+    <section>
+      <h3>Images (&lt;img&gt;)</h3>
+      <p>Always include an <code>alt</code> attribute for accessibility.</p>
+      <img src="assets/img/sample.jpg" alt="bird" width="200"/>
+    </section>
+
+    <section>
+      <h3>Lists (&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;)</h3>
+      <p>Unordered lists use bullets; ordered lists use numbers.</p>
+      <ul>
+        <li>Apple</li><li>Banana</li><li>Orange</li>
+      </ul>
+      <ol>
+        <li>First</li><li>Second </li><li>Third </li>
+      </ol>
+    </section>
+
+    <section>
+      <h3>Tables (&lt;table&gt;)</h3>
+      <p>Use <code>&lt;thead&gt;</code> for headers and <code>&lt;tbody&gt;</code> for rows.</p>
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Age</th><th>Role</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pawan</td><td>21</td><td>Student</td></tr>
+          <tr><td>Sita</td><td>23</td><td>Developer</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h3>Forms (&lt;form&gt;)</h3>
+      <p>Labels should be associated with inputs for accessibility.</p>
+      <form aria-label="Sample form">
+        <label for="name">Name:</label>
+        <input type="text" id="name"/>
+        <br/><br/>
+        <label for="email">Email:</label>
+        <input type="email" id="email"/>
+        <br/><br/>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Reflection</h2>
+      <p>
+        This page demonstrates core HTML elements that form the building blocks
+        of all websites. HTML handles structure; CSS and JavaScript add design
+        and logic.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Pawan Pandey | CET138 Full Stack Development ePortfolio</p>
+  </footer>
+</body>
+</html>
